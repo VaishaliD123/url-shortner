@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -59,3 +60,22 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# URL Shortener App
+
+This is a simple Laravel app to shorten URLs.
+
+## Features
+
+- Submit a long URL and get a shortened one.
+- Redirect short URL to original URL.
+- Admin page to track URLs and visits.
+
+## How to Run
+
+1. Clone the repo
+2. Run `composer install`
+3. Set up `.env` file
+4. Run migrations: `php artisan migrate`
+5. Run server: `php artisan serve`
+>>>>>>> 5b3c27fc056a7ecc9f2a3817d6a047d78ceba548
